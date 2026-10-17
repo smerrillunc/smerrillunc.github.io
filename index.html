@@ -1,950 +1,374 @@
-<!DOCTYPE HTML>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scott Merrill</title>
+  <meta name="author" content="Scott Merrill">
+  <meta name="description" content="Scott Merrill is a PhD student at UNC Chapel Hill researching LLM interpretability, alignment, and deception in language models.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
 
-    <title>Scott Merrill</title>
+<nav class="nav">
+  <div class="container">
+    <a class="nav-name" href="#">Scott Merrill</a>
+    <div class="nav-links">
+      <a href="#publications">Publications</a>
+      <a href="#projects">Projects</a>
+      <a href="#teaching">Teaching</a>
+      <a href="data/resume.pdf">CV</a>
+    </div>
+  </div>
+</nav>
 
-    <meta name="author" content="Scott Merrill">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
-    <link rel="stylesheet" type="text/css" href="stylesheet.css">
-    
-  </head>
+<main class="container">
 
-  <body>
-    <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-      <tr style="padding:0px">
-        <td style="padding:0px">
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            <tr style="padding:0px">
-              <td style="padding:2.5%;width:63%;vertical-align:middle">
-                <p class="name" style="text-align: center;">
-                  Scott Merrill, CFA, FRM
-                </p>
-                <p>
-                I’m from Meredith, New Hampshire, and currently a third-year PhD student advised by Shashank Srivastava. My research focuses on LLM interpretability and alignment, with a particular emphasis on understanding deceptive behavior in large language models. I’m interested in when and why deception arises, how it can be systematically detected, and what interventions or training mechanisms might mitigate it. More broadly, I aim to develop mechanistic insights that translate into concrete improvements in model alignment and safety.
-                <br>
-                <br>
-                Before starting my PhD, I spent several years as a quantitative researcher at Wall Street banks. Though, I've decided I prefer asking “why” to “how much,” and that catching models in lies is far more satisfying than catching humans. Of course that's a joke, not all bankers are liers...only the good ones 😂. Outside of research, I'm a huge fan of stand-up comedy.  If I ever get bored of AI I'd want to be a comic.  I’m also obsessed with blues guitar.  I don't let myself play more than two hours a day on school days otherwise nothing gets done. My favorite guitarists are Mark Knopfler, Eric Clapton and Jimi Hendrix (of course). I’m also a lifelong Boston sports fan. You’ll have to forgive me if I hog the bar TV even when the Patriots are down 40— <a href="https://www.youtube.com/watch?v=Izfy0BuqRG0">you gotta believe!</a> 
-                </p>
-                <p style="text-align:center">
-                  <a href="mailto:smerrill@unc.edu">Email</a> &nbsp;/&nbsp;
-                  <a href="data/resume.pdf">CV</a> &nbsp;/&nbsp;
-                  <!--<a href="https://scholar.google.com/citations?hl=en&user=jktWnL8AAAAJ">Scholar</a> &nbsp;/&nbsp;-->
-                  <a href="https://github.com/smerrillunc/">Github</a>
-                </p>
-              </td>
-              <td style="padding:2.5%;width:37%;max-width:37%">
-                <a href="images/scottMerrill.jpg"><img style="width:100%;max-width:100%;object-fit: cover; border-radius: 50%;" alt="profile photo" src="images/scottMerrill.jpg" class="hoverZoomLink"></a>
-              </td>
-            </tr>
-          </tbody></table>
+  <header class="hero" id="about">
+    <div>
+      <h1>Scott Merrill <span class="credentials">CFA, FRM</span></h1>
+      <p class="role">PhD Student, Computer Science &middot; University of North Carolina at Chapel Hill</p>
+      <p>
+        I am a third-year PhD student advised by <a href="https://www.ssriva.com/">Shashank Srivastava</a>.
+        My research focuses on LLM interpretability and alignment, with a particular emphasis on understanding
+        deceptive behavior in large language models. I&rsquo;m interested in when and why deception arises, how it
+        can be systematically detected, and what interventions or training mechanisms might mitigate it. More broadly,
+        I aim to develop mechanistic insights that translate into concrete improvements in model alignment and safety.
+      </p>
+      <p>
+        Before starting my PhD, I spent several years as a quantitative researcher at Wall Street banks. I&rsquo;ve
+        since decided I prefer asking &ldquo;why&rdquo; to &ldquo;how much,&rdquo; and that catching models in lies is
+        far more satisfying than catching humans. I&rsquo;m originally from Meredith, New Hampshire. Outside of research,
+        I&rsquo;m a big fan of stand-up comedy, play blues guitar (Mark Knopfler, Eric Clapton, and Jimi Hendrix are my
+        favorites), and am a lifelong Boston sports fan &mdash; <a href="https://www.youtube.com/watch?v=Izfy0BuqRG0">you gotta believe!</a>
+      </p>
+      <div class="links">
+        <a href="mailto:smerrill@unc.edu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.24-8 5-8-5V6l8 5 8-5z"/></svg>Email</a>
+        <a href="data/resume.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8zm-1 7V3.5L18.5 9zM8 13h8v2H8zm0 4h8v2H8z"/></svg>CV</a>
+        <a href="https://scholar.google.com/citations?user=m7SY2_gAAAAJ&amp;hl=en"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9zM5 13.18v4L12 21l7-3.82v-4L12 17z"/></svg>Google Scholar</a>
+        <a href="https://github.com/smerrillunc/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <a href="images/scottMerrill.jpg"><img src="images/scottMerrill_web.jpg" alt="Photo of Scott Merrill"></a>
+    </div>
+  </header>
 
+  <section id="publications">
+    <h2>Publications / Preprints</h2>
 
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-              <tr>
-              <td style="padding:16px;width:100%;vertical-align:middle">
-                <h2>Publications</h2>
-              </td>
-            </tr>
-          </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+    <div class="entry no-thumb">
+      <div>
+        <a class="title" href="https://arxiv.org/abs/2605.17113">The Point of No Return: Counterfactual Localization of Deceptive Commitment in Language-Model Reasoning</a>
+        <div class="authors"><strong>Scott Merrill</strong>, <a href="https://www.ssriva.com/">Shashank Srivastava</a></div>
+        <div class="venue"><span class="tag">Preprint</span>arXiv preprint arXiv:2605.17113, 2026</div>
+        <div class="entry-links">
+          <a href="https://arxiv.org/abs/2605.17113">arXiv</a>
+          <a href="https://arxiv.org/pdf/2605.17113">PDF</a>
+        </div>
+        <details>
+          <summary>Abstract</summary>
+          <p>Existing deception datasets label completed outputs as honest or deceptive, treating deception as a property of the final response rather than a function of the model's reasoning trace. This obscures a more fundamental question: when does a language model become committed to deception? We introduce counterfactual localization: for each sentence prefix in a reasoning trace, we fix the prefix, resample continuations, and estimate the probability of a deceptive outcome. To scale this, we construct five environments (spanning strategic bluffing, maze guidance, financial advice, used-car sales, and offer negotiation) in which deception is never prompted but emerges from strategic incentives and labels follow mechanically from environment state rather than subjective human judgment. The resulting corpus localizes ~1.46M sentences across four reasoning models, drawn from over 94.1M sampled continuations, 91.5B generated tokens, and over 100K scenarios. Sentence-level human evaluation confirms that detected commitment points correspond to interpretable shifts in decision state. Using this resource, we show that lexical cues for commitment prediction transfer poorly across environments, whereas attention-based transition features generalize out of distribution, suggesting that deceptive commitment is reflected in reusable changes in reasoning dynamics rather than surface form. We further identify compact attention-head sets (under 10% of heads) that, selected on one environment, causally suppress deceptive commitment across held-out environments. We release the corpus as a substrate for studying deception, and more broadly commitment, in language-model reasoning.</p>
+        </details>
+      </div>
+    </div>
 
-          <tr onmouseout="alignerf_stop()" onmouseover="alignerf_start()">
-            <td style="padding:16px;width:30%;vertical-align:middle;">
-              <div class="one">
-                <div class="two" id='point_of_order'>
-                  <img src='images/point_of_order.png' width="200" height="auto"></div>
-                <img src='images/point_of_order.png' width="200" height="auto">
-              </div>
-              <script type="text/javascript">
-                function alignerf_start() {
-                  document.getElementById('point_of_order').style.opacity = "1";
-                }
+    <div class="entry no-thumb">
+      <div>
+        <a class="title" href="https://arxiv.org/abs/2511.17813">Point of Order: Action-Aware LLM Persona Modeling for Realistic Civic Simulation</a>
+        <div class="authors"><strong>Scott Merrill</strong>, <a href="https://www.ssriva.com/">Shashank Srivastava</a></div>
+        <div class="venue"><span class="tag">Preprint</span>arXiv preprint arXiv:2511.17813, 2025</div>
+        <div class="entry-links">
+          <a href="https://arxiv.org/abs/2511.17813">arXiv</a>
+          <a href="https://github.com/smerrillunc/action-aware-llms">Code</a>
+        </div>
+        <details>
+          <summary>Abstract</summary>
+          <p>Large language models (LLMs) offer unprecedented opportunities to simulate multi-party deliberation in real-world settings, but realistic persona-aware modeling has been limited by the lack of speaker-attributed data and structured procedural information. This work presents a complete, reproducible pipeline for collecting, processing, and modeling multi-speaker deliberations. Publicly available Zoom recordings are transformed into speaker-attributed transcripts using multimodal diarization, and enriched with structured metadata including personas, agenda topics, and turn-level action tags. Parameter-efficient fine-tuning enables LLMs to generate dialogue that is both plausible and consistent with individual speaker styles. Evaluation across three newly released local government datasets—school board, municipal council, and appellate court meetings—demonstrates substantial reductions in perplexity, increased classifier-based fooling, and improved speaker-attribution accuracy. Human studies confirm that simulations are largely indistinguishable from real interactions, and temporal guidance enhances procedural coherence. The results provide a practical recipe for researchers to collect large-scale data, validate models, and run hyper-realistic simulations of real-world deliberative processes.</p>
+        </details>
+      </div>
+    </div>
+  </section>
 
-                function alignerf_stop() {
-                  document.getElementById('point_of_order').style.opacity = "0";
-                }
-                alignerf_stop()
-              </script>
-            </td>
-            <td style="padding:8px;width:70%;vertical-align:middle">
-              <a href="https://www.arxiv.org/abs/2511.17813">
-                <span class="papertitle">Point of Order: Action-Aware LLM Persona Modeling for Realistic Civic Simulation</span>
-              </a>
-              <br>
-              <strong>Scott Merrill</strong>,
-              <a href="https://www.ssriva.com//">Shashank Srivastava</a>
-              <br>
-              <em>Submitted to ACL, January, 2026</em>
-              <br>
-              <a href="https://github.com/smerrillunc/action-aware-llms">Github</a>
-              /
-              <a href="https://www.arxiv.org/abs/2511.17813">arXiv</a>
-              <p></p>
-              <p>
-              Large language models (LLMs) offer unprecedented opportunities to simulate multi-party deliberation in real-world settings, but realistic persona-aware modeling has been limited by the lack of speaker-attributed data and structured procedural information. This work presents a complete, reproducible pipeline for collecting, processing, and modeling multi-speaker deliberations. Publicly available Zoom recordings are transformed into speaker-attributed transcripts using multimodal diarization, and enriched with structured metadata including personas, agenda topics, and turn-level action tags. Parameter-efficient fine-tuning enables LLMs to generate dialogue that is both plausible and consistent with individual speaker styles. Evaluation across three newly released local government datasets—school board, municipal council, and appellate court meetings—demonstrates substantial reductions in perplexity, increased classifier-based fooling, and improved speaker-attribution accuracy. Human studies confirm that simulations are largely indistinguishable from real interactions, and temporal guidance enhances procedural coherence. The results provide a practical recipe for researchers to collect large-scale data, validate models, and run hyper-realistic simulations of real-world deliberative processes.
-              </p>
-            </td>
-          </tr>
-          
-          <tr onmouseout="alignerf_stop()" onmouseover="alignerf_start()">
-            <td style="padding:16px;width:30%;vertical-align:middle">
-              <div class="one">
-                <div class="two" id='alignerf_image'>
-                  <img src='images/population_learning.png' width="200"></div>
-                <img src='images/population_learning.png' width="200">
-              </div>
-              <script type="text/javascript">
-                function alignerf_start() {
-                  document.getElementById('population_learning').style.opacity = "1";
-                }
+  <section id="projects">
+    <h2>Projects</h2>
+    <p class="section-note">Selected course and independent research projects.</p>
 
-                function alignerf_stop() {
-                  document.getElementById('population_learning').style.opacity = "0";
-                }
-                alignerf_stop()
-              </script>
-            </td>
-            <td style="padding:8px;width:70%;vertical-align:middle">
-              <a href="data/Population_based_learning_in_simple_stochastic_games.pdf">
-                <span class="papertitle">Population-based learning in simple stochastic games</span>
-              </a>
-              <br>
-              <strong>Scott Merrill</strong>,
-              <a href="https://datascience.unc.edu/person/alex-mcavoy/">Alex McAvoy</a>
-              <br>
-              <em>Submitted to AAMAS, January, 2026</em>
-              <br>
-              <a href="https://github.com/smerrillunc/population_learning">Github</a>
-              /
-              <a href="data/Population_based_learning_in_simple_stochastic_games.pdf">arXiv</a>
-              <p></p>
-              <p>
-              Conflicts of interest are ubiquitous in populations. When individuals interact, there are often discrepancies between what is best for the individual and what is best for the larger group. Social dilemmas capture the differing incentives between individuals and groups, and specific models like the prisoner's dilemma have been studied extensively in both evolutionary game theory and multi-agent reinforcement learning. However, at the intersection of these fields lies the understudied question of how population-level stochasticity affects collective learning dynamics and emergent behaviors. In this work, we study the impact of random interactions in populations of greedy (purely self-interested) agents by examining simple, mixed-motivation stochastic games. Despite the fact that naive self-play leads to inefficient outcomes in cooperative social dilemmas, we find that stochasticity in interaction partners within a population can reverse these outcomes, leading to much larger rewards, on average. This behavior is consistent across a variety of social dilemmas, and it suggests that transient (rather than stable) encounters can serve as a mechanism for eliciting prosocial behaviors in a population, even when all agents are self-interested.
-              </p>
-            </td>
-          </tr>
-          </tbody></table>
+    <div class="entry">
+      <div class="thumb"><a href="data/Multi_Modal_Final.pdf"><img src="images/VMR.png" alt="" loading="lazy"></a></div>
+      <div>
+        <a class="title" href="data/Multi_Modal_Final.pdf">Optical Flow Matching for Video-to-Music Retrieval</a>
+        <div class="authors"><strong>Scott Merrill</strong></div>
+        <div class="entry-links">
+          <a href="data/Multi_Modal_Final.pdf">Report</a>
+          <a href="https://github.com/smerrillunc/VMR">Code</a>
+        </div>
+        <details>
+          <summary>Abstract</summary>
+          <p>This paper tackles the challenging task of video-to-music retrieval (VMR), which involves automatically selecting the most suitable music for a given video clip. Extending the VM-Net framework, this work addresses two key limitations: the use of static, time-agnostic feature representations and the assumption of a single ground-truth audio track per video. The core hypothesis is that high-motion video segments should correspond to high-energy, fast-paced music. To capture this dynamic, the paper introduces a novel segmentation method based on optical flow to detect "regime changes" in video motion. A new loss function is proposed to align video and audio segments according to optical flow-derived motion rankings. Temporal dependencies in both modalities are modeled using transformer encoders, replacing VM-Net’s simpler fully connected architecture. Evaluations on the HIMV-50K and SymMV datasets show that while the proposed model (OF-VMNet) lags behind VM-Net on standard retrieval metrics like Recall@k and FAD, it consistently outperforms on the AV-ALIGN metric—highlighting improved temporal synchronization. Notably, OF-VM-Net demonstrates greater robustness to distribution shifts, showing less performance drop on the out-of-distribution SymMV dataset. All code for this project is publicly available at: https://github.com/smerrillunc/VMR.</p>
+        </details>
+      </div>
+    </div>
 
+    <div class="entry">
+      <div class="thumb"><a href="data/ViT_Final.pdf"><img src="images/VMGen.png" alt="" loading="lazy"></a></div>
+      <div>
+        <a class="title" href="data/ViT_Final.pdf">Video-to-Music Generation</a>
+        <div class="authors"><strong>Scott Merrill</strong>, Titus Spielvogel</div>
+        <div class="entry-links">
+          <a href="data/ViT_Final.pdf">Report</a>
+          <a href="data/vmg_poster.pdf">Poster</a>
+          <a href="https://github.com/tee2s/VidMuse">Code</a>
+          <a href="https://www.youtube.com/watch?v=nHcTFMBWjFY">Demo 1</a>
+          <a href="https://www.youtube.com/watch?v=CvTeiMnIEfI">Demo 2</a>
+        </div>
+        <details>
+          <summary>Abstract</summary>
+          <p>Music plays a vital role in enhancing video content, yet automatically generating background music that aligns with a video’s pacing, tone, and narrative remains a complex challenge. This work tackles the task of video-to-music generation by proposing a novel method that balances fine-grained temporal synchronization with overall musical coherence. Our approach combines optical flow–based motion embeddings with CLIP-derived visual embeddings through a cross-attention mechanism, enabling the model to capture both dynamic motion and high-level semantic context. These fused representations condition an autoregressive transformer decoder to generate music tokens aligned with the visual input. Remarkably, our method remains competitive with prior work such as VidMuse, despite using five times fewer parameters and being trained on less than one-eighth the amount of data. These findings highlight the critical importance of high-quality, tightly aligned training data, demonstrating that a well-curated subset of the V2M dataset can compensate for smaller dataset size and model scale.</p>
+        </details>
+      </div>
+    </div>
 
-     <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-              <tr>
-              <td style="padding:16px;width:100%;vertical-align:middle">
-                <h2>Projects</h2>
-              </td>
-            </tr>
-          </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+    <div class="entry">
+      <div class="thumb"><a href="data/Multi_Level_Selection_for_OOD_Ensembles.pdf"><img src="images/MLLS.png" alt="" loading="lazy"></a></div>
+      <div>
+        <a class="title" href="data/Multi_Level_Selection_for_OOD_Ensembles.pdf">Multi-Level Selection for OOD Ensembles</a>
+        <div class="authors"><strong>Scott Merrill</strong>, Hung-Tien Huang</div>
+        <div class="entry-links">
+          <a href="data/Multi_Level_Selection_for_OOD_Ensembles.pdf">Report</a>
+        </div>
+        <details>
+          <summary>Abstract</summary>
+          <p>Traditional machine learning models are trained under the assumption that the data used for training the model will not change when the model is used for inference. However, such assumption might not hold during inference as distribution shift might occur. The Out-of-Distribution (OOD) generalization task aims to train trustworthy models under any hypothetical distribution shift. Prior works tackle OOD generalization from different perspective, including but not limited to representation learning, self-supervised learning, and model ensembling [Liu et al., 2021]. In this work, we apply genetic algorithms to construct ensembles where the training data and features of the underlying models are jointly optimized. Given an ensemble produced by genetic algorithm, we further propose a post-hoc mixture of expert training procedure that further improve OOD generalization performance.</p>
+        </details>
+      </div>
+    </div>
 
+    <div class="entry">
+      <div class="thumb"><a href="data/NLP_Final_Project_Report.pdf"><img src="images/Skill-Acquisition.png" alt="" loading="lazy"></a></div>
+      <div>
+        <a class="title" href="data/NLP_Final_Project_Report.pdf">Skill-Acquisition in LLM Agents</a>
+        <div class="authors"><strong>Scott Merrill</strong>, Titus Spielvogel, Isai Garcia-Baza</div>
+        <div class="entry-links">
+          <a href="data/NLP_Final_Project_Report.pdf">Report</a>
+          <a href="data/llm_skill_slides.pdf">Slides</a>
+        </div>
+        <details>
+          <summary>Abstract</summary>
+          <p>We investigate how Large Language Model Agents (LLM Agents) can acquire new skills from a set of primitive actions that help to solve tasks in a specific environment. We present four changes to LearnAct (Zhao et al., 2024). Our changes mostly target the tool creation process. We evaluate our modifications on the Gripper environment and compare them to LearnAct. To investigate the effect of each proposed modification we perform an ablation study.</p>
+        </details>
+      </div>
+    </div>
 
-          
-          <tr onmouseout="alignerf_stop()" onmouseover="alignerf_start()">
-            <td style="padding:16px;width:30%;vertical-align:middle">
-              <div class="one">
-                <div class="two" id='alignerf_image'>
-                  <img src='images/VMR.png' width="200" height="200"></div>
-                <img src='images/VMR.png' width="200"  height="200">
-              </div>
-              <script type="text/javascript">
-                function alignerf_start() {
-                  document.getElementById('VMR').style.opacity = "1";
-                }
+    <div class="entry">
+      <div class="thumb"><a href="data/COMP_790_Medical_Diagnostics.pdf"><img src="images/AI-Med.png" alt="" loading="lazy"></a></div>
+      <div>
+        <a class="title" href="data/COMP_790_Medical_Diagnostics.pdf">Securing AI-Driven Medical Diagnostics: Detecting Adversarial Examples in Healthcare Imaging</a>
+        <div class="authors">Saurav Raj Pandey, <strong>Scott Merrill</strong></div>
+        <div class="entry-links">
+          <a href="data/COMP_790_Medical_Diagnostics.pdf">Report</a>
+        </div>
+        <details>
+          <summary>Abstract</summary>
+          <p>Machine Learning (ML) models have revolutionized healthcare diagnostics but are vulnerable to adversarial attacks, where subtle input modifications can lead to inaccurate diagnosis. In this work, we evaluate the vulnerability of AI-driven medical diagnostics to gradient-based attacks – Universal Adversarial Perturbation (UAP) and Projected Gradient Descent (PGD). We find a roughly 36% and 60% drops in accuracy in popular deep learning models like VGG16 and EfficientNetB0 respectively due to the adversarial perturbations. To mitigate these threats, we build a simple yet accurate detection framework that is 95% accurate for identifying UAP perturbations and 72% for PGD perturbations. Our findings support the urgent need for robust defenses to secure AI systems in high-stakes areas such as healthcare.</p>
+        </details>
+      </div>
+    </div>
 
-                function alignerf_stop() {
-                  document.getElementById('VMR').style.opacity = "0";
-                }
-                alignerf_stop()
-              </script>
-            </td>
-            <td style="padding:8px;width:70%;vertical-align:middle">
-              <a href="data/Multi_Modal_Final.pdf">
-                <span class="papertitle">Optical Flow Matching for Video-to-Music Retrieval</span>
-              </a>
-              <br>
-              <strong>Scott Merrill</strong>
-              <br>
-              <a href="data/Multi_Modal_Final.pdf">Report</a> /
-              <a href="https://github.com/smerrillunc/VMR">Github</a>
-              <p></p>
-              <p>
-              This paper tackles the challenging task of video-to-music retrieval (VMR), which
-              involves automatically selecting the most suitable music for a given video clip.
-              Extending the VM-Net framework, this work addresses two key limitations: the
-              use of static, time-agnostic feature representations and the assumption of a single
-              ground-truth audio track per video. The core hypothesis is that high-motion video
-              segments should correspond to high-energy, fast-paced music. To capture this
-              dynamic, the paper introduces a novel segmentation method based on optical flow
-              to detect "regime changes" in video motion. A new loss function is proposed to
-              align video and audio segments according to optical flow-derived motion rankings.
-              Temporal dependencies in both modalities are modeled using transformer encoders,
-              replacing VM-Net’s simpler fully connected architecture. Evaluations on the
-              HIMV-50K and SymMV datasets show that while the proposed model (OF-VM-
-              Net) lags behind VM-Net on standard retrieval metrics like Recall@k and FAD,
-              it consistently outperforms on the AV-ALIGN metric—highlighting improved
-              temporal synchronization. Notably, OF-VM-Net demonstrates greater robustness
-              to distribution shifts, showing less performance drop on the out-of-distribution
-              SymMV dataset. All code for this project is publicly available at: https://
-              github.com/smerrillunc/VMR.
-            </p>
-            </td>
-          </tr>
+    <div class="entry">
+      <div class="thumb"><a href="data/Evolution_Project.pdf"><img src="images/OOD_EVO.png" alt="" loading="lazy"></a></div>
+      <div>
+        <a class="title" href="data/Evolution_Project.pdf">Evolutionary Approaches for OOD Ensembles</a>
+        <div class="authors"><strong>Scott Merrill</strong></div>
+        <div class="entry-links">
+          <a href="data/Evolution_Project.pdf">Report</a>
+        </div>
+        <details>
+          <summary>Abstract</summary>
+          <p>Traditional Machine Learning (ML) models are trained under the assumption that the training data and testing data follow the same distribution. However, such assumption might not hold in practice. The Out-of-Distribution (OOD) generalization task aims to train trustworthy models under any hypothetical distribution shift. One approach to this problem may be to ensemble a diverse collection of models. Given each individual model is reasonably accurate and produces independent errors with respect to the other models, mistakes may cancel out leading to an ensemble with good generalization ability Johansson et al. [2007]. This paper explores several approaches based on Evolutionary Algorithms (EA) to construct ensembles for OOD generalization. In total, four algorithms are considered which can be broadly categorized based on the evolutionary fitness function they are optimizing. Two algorithms attempt to optimize for Quality Diversity (QD) Pugh et al. [2016]; that is, models that are both accurate and novel. The second class of algorithms attempts to optimize a fitness function to approximate the true OOD accuracy. We compare the two approaches and comment on the appropriateness of each objective for OOD generalization.</p>
+        </details>
+      </div>
+    </div>
 
+    <div class="entry">
+      <div class="thumb"><a href="data/COMP_755.pdf"><img src="images/COMP_755.png" alt="" loading="lazy"></a></div>
+      <div>
+        <a class="title" href="data/COMP_755.pdf">Deep Learning for Point Cloud Classification</a>
+        <div class="authors">Anirudh Patil, Johnathan Leung, <strong>Scott Merrill</strong>, Luke Duan</div>
+        <div class="entry-links">
+          <a href="data/COMP_755.pdf">Report</a>
+        </div>
+        <details>
+          <summary>Abstract</summary>
+          <p>Recent advancements in remote sensing technologies have led to the growing popularity of three-dimensional (3D) representations of objects and scenes across industries, including autonomous driving, robotics, and medical imaging. Point clouds, a common format for storing 3D data from sensors, present unique challenges for applying deep learning techniques, which have demonstrated groundbreaking results in 2D image segmentation and classification. A key challenge in working with point clouds lies in their lack of a prescribed point order, requiring models to enforce permutation invariance—ensuring predictions remain consistent regardless of point arrangement. Additionally, constructing local features in point clouds is complicated by factors such as variable point densities and the need for efficient aggregation of neighborhood information. This report explores state-of-the-art methods for addressing these challenges, with a particular focus on Transformer-based architectures. Initially developed for natural language processing, the Transformer model has been successfully applied to point clouds to model local contexts and point relationships. Despite its promising results, there remain areas for improvement, such as enhancing local feature aggregation, optimizing embedding modules, and increasing the efficiency of the attention layer. We investigate these challenges and propose potential improvements in the Point Cloud Transformer model to enhance 3D point cloud classification accuracy while maintaining computational efficiency.</p>
+        </details>
+      </div>
+    </div>
 
-          <tr onmouseout="alignerf_stop()" onmouseover="alignerf_start()">
-            <td style="padding:16px;width:30%;vertical-align:middle">
-              <div class="one">
-                <div class="two" id='alignerf_image'>
-                  <img src='images/VMGen.png' width="200" height="200"></div>
-                <img src='images/VMGen.png'  width="200" height="200">
-              </div>
-              <script type="text/javascript">
-                function alignerf_start() {
-                  document.getElementById('VMGen').style.opacity = "1";
-                }
+    <div class="entry">
+      <div class="thumb"><a href="data/OOD_Ensembles_Final.pdf"><img src="images/OOD_Ensemble.png" alt="" loading="lazy"></a></div>
+      <div>
+        <a class="title" href="data/OOD_Ensembles_Final.pdf">Ensemble Pruning for OOD Generalization</a>
+        <div class="authors"><strong>Scott Merrill</strong></div>
+        <div class="entry-links">
+          <a href="data/OOD_Ensembles_Final.pdf">Report</a>
+        </div>
+        <details>
+          <summary>Abstract</summary>
+          <p>Out-of-distribution (OOD) generalization presents a significant challenge in machine learning, especially for tabular data, which is prevalent in critical domains like healthcare and finance. A key obstacle in improving OOD performance is the lack of reliable proxy measures for OOD behavior. While in-distribution (ID) metrics, such as accuracy, are commonly used for model selection, they often fail to correlate well with OOD performance. In this work, we introduce a systematic framework for identifying OOD proxy metrics that can be utilized for both model calibration and selection across a wide range of downstream tasks. We demonstrate how these OOD proxies can be integrated into an evolutionary ensemble pruning algorithm. Our experiments show that optimizing for validation AUC leads to overfitting to ID data, resulting in suboptimal performance in real-world settings. In contrast, optimizing for our proposed OOD metrics results in ensemble models that are more robust to distribution shifts. These findings highlight the need for OOD-aware model selection strategies and provide practical insights for building models that perform well across environments.</p>
+        </details>
+      </div>
+    </div>
 
-                function alignerf_stop() {
-                  document.getElementById('VMGen').style.opacity = "0";
-                }
-                alignerf_stop()
-              </script>
-            </td>
-            <td style="padding:8px;width:70%;vertical-align:middle">
-              <a href="data/ViT_Final.pdf">
-                <span class="papertitle">Video-to-Music Generation</span>
-              </a>
-              <br>
-              <strong>Scott Merrill</strong>,
-              Titus Spielvogel
-              <br>
-              <a href="data/ViT_Final.pdf">Report</a> /
-              <a href="data/vmg_poster.pdf">Poster</a> / 
-              <a href="https://github.com/tee2s/VidMuse">Github</a> /
-              <a href="https://www.youtube.com/watch?v=nHcTFMBWjFY">Demo 1</a> /
-              <a href="https://www.youtube.com/watch?v=CvTeiMnIEfI">Demo 2</a>
-              <p></p>
-              <p>
-                Music plays a vital role in enhancing video content,
-                yet automatically generating background music that aligns
-                with a video’s pacing, tone, and narrative remains a com-
-                plex challenge. This work tackles the task of video-to-music
-                generation by proposing a novel method that balances
-                fine-grained temporal synchronization with overall musi-
-                cal coherence. Our approach combines optical flow–based
-                motion embeddings with CLIP-derived visual embeddings
-                through a cross-attention mechanism, enabling the model to
-                capture both dynamic motion and high-level semantic con-
-                text. These fused representations condition an autoregres-
-                sive transformer decoder to generate music tokens aligned
-                with the visual input. Remarkably, our method remains
-                competitive with prior work such as VidMuse, despite using
-                five times fewer parameters and being trained on less than
-                one-eighth the amount of data. These findings highlight the
-                critical importance of high-quality, tightly aligned training
-                data, demonstrating that a well-curated subset of the V2M
-                dataset can compensate for smaller dataset size and model
-                scale.
-            </p>
-            </td>
-          </tr>
+    <div class="entry">
+      <div class="thumb"><a href="data/DeepQLearning.pdf"><img src="images/DeepQLearning.png" alt="" loading="lazy"></a></div>
+      <div>
+        <a class="title" href="data/DeepQLearning.pdf">Deep Q-Learning</a>
+        <div class="authors"><strong>Scott Merrill</strong></div>
+        <div class="entry-links">
+          <a href="data/DeepQLearning.pdf">Report</a>
+        </div>
+        <details>
+          <summary>Abstract</summary>
+          <p>By rewarding desired behaviors and penalizing unwanted actions, Reinforcement Learning applies concepts from classical conditioning to train agents to optimally navigate an environment. In 1992, Chris Watkins presented the proof of convergence of a technique known as Q-Learning whereby agents can be conditioned to identify and exploit the series of actions that maximizes their cumulative reward [2]. Such techniques, however, require finite state spaces and thus are applicable only to select domains. Deep Q-Learning is an extension of the original Q-Learning algorithm that is scalable to infinite state-space environments. While Deep-Q Learning algorithms are not guaranteed to converge, several strategies can be implemented to make convergence more likely [1]. In this paper we demonstrate the training of a Deep QNetwork to teach a virtual agent to land in OpenAI Gym's LunarLander-v2 environment. We demonstrate the use of experience replay, fixed Q-Targets and 𝜖 −greedy exploration which help support convergence and additionally explore how hyperparameters can be tuned to enable efficient learning. This work serves to demonstrate the efficiency of properly parameterized Deep Q-Networks and highlight the broadened class of infinite state space problems they can solve.</p>
+        </details>
+      </div>
+    </div>
 
-        <tr onmouseout="alignerf_stop()" onmouseover="alignerf_start()">
-            <td style="padding:16px;width:30%;vertical-align:middle">
-              <div class="one">
-                <div class="two" id='alignerf_image'>
-                  <img src='images/MLLS.png' width="200" height="200"></div>
-                <img src='images/MLLS.png' width="200" height="200">
-              </div>
-              <script type="text/javascript">
-                function alignerf_start() {
-                  document.getElementById('MLLS').style.opacity = "1";
-                }
+    <div class="entry">
+      <div class="thumb"><a href="data/MDPs.pdf"><img src="images/MDPs.png" alt="" loading="lazy"></a></div>
+      <div>
+        <a class="title" href="data/MDPs.pdf">Markov Decision Processes</a>
+        <div class="authors"><strong>Scott Merrill</strong></div>
+        <div class="entry-links">
+          <a href="data/MDPs.pdf">Report</a>
+        </div>
+        <details>
+          <summary>Abstract</summary>
+          <p>Unlike other Machine Learning paradigms concerned with prediction or classification, Reinforcement Learning (RL) problems seek to train agents to act optimally by rewarding desired behaviors and punishing unwanted actions. RL typically requires casting the problem into a Markov Decision Process (MDP), which may not be intuitive or well-suited for all problems. However, properly framing a task as a RL problem often enables for efficient solutions. As such, RL techniques are used widely in domains ranging from supply chain management to robotic motion. This paper seeks to frame two complex problems as MDPs such that they can be solved efficiently in the RL framework. Three RL algorithms derived from Richard Bellman’s dynamic programming equations will be used to solve two MDPs with very different properties. In particular, policy iteration (PI), value iteration (VI) and Q-Learning (QL) will each be considered; the performance of each of these algorithms will be analyzed as to determine their properties and the types of problems in which each algorithm may be preferred.</p>
+        </details>
+      </div>
+    </div>
 
-                function alignerf_stop() {
-                  document.getElementById('MLLS').style.opacity = "0";
-                }
-                alignerf_stop()
-              </script>
-            </td>
-            <td style="padding:8px;width:70%;vertical-align:middle">
-              <a href="data/Multi_Level_Selection_for_OOD_Ensembles.pdf">
-                <span class="papertitle">Multi-Level Selection for OOD Ensembles</span>
-              </a>
-              <br>
-              <strong>Scott Merrill</strong>,
-              Hung-Tien Huang, 
-              <br>
-              <a href="data/Multi_Level_Selection_for_OOD_Ensembles.pdf">Report</a>
-              <p></p>
-              <p>
-              Traditional machine learning models are trained under the assumption that the data
-              used for training the model will not change when the model is used for inference.
-              However, such assumption might not hold during inference as distribution shift
-              might occur. The Out-of-Distribution (OOD) generalization task aims to train
-              trustworthy worthy models under any hypothetical distribution shift. Prior works
-              tackle OOD generalization from different perspective, including but not limited to
-              representation learning, self-supervised learning, and model ensembeling [Liu et al.,
-              2021]. In this work, we apply genetic algorithms to construct ensembles where
-              the the training data and features of the underlying models are jointly optimized.
-              Given an ensemble produced by genetic algorithm, we further propose a post-hoc
-              mixture of expert training procedure that further improve OOD generalization
-              performance.
-            </p>
-            </td>
-          </tr>
+    <div class="entry">
+      <div class="thumb"><a href="data/NBA_Predictions.pdf"><img src="images/NBA_Predictions.png" alt="" loading="lazy"></a></div>
+      <div>
+        <a class="title" href="data/NBA_Predictions.pdf">Predicting Win Probability for NBA Games</a>
+        <div class="authors"><strong>Scott Merrill</strong>, Jiajie Chen, Mohammad Suffian Hamzah, Daniel Allen Lepkofker</div>
+        <div class="entry-links">
+          <a href="data/NBA_Predictions.pdf">Report</a>
+        </div>
+        <details>
+          <summary>Abstract</summary>
+          <p>With recent legislation allowing sports gambling in some US states, there is ample opportunity to bet and make money on sportsbooks’ quoted odds and inefficiencies in their calculations. In this paper, we explore different time-dependent machine learning models and conduct experiments to determine their efficacy in predicting the outcome of NBA games. We trained models to evaluate the outcome of each game by examining the participating teams’ previous 10 games. We further tune the hyper-parameters of these models, apply regularization to prevent overfitting, experiment with various loss functions and devise self-supervision tasks to augment their training. We finally show how our models can be ensembled to further improve performance and outperform popular modeling methods applied in the sports betting domain.</p>
+        </details>
+      </div>
+    </div>
 
+    <div class="entry">
+      <div class="thumb"><a href="data/Temporal_difference.pdf"><img src="images/Temporal_difference.png" alt="" loading="lazy"></a></div>
+      <div>
+        <a class="title" href="data/Temporal_difference.pdf">Temporal Difference Prediction</a>
+        <div class="authors"><strong>Scott Merrill</strong></div>
+        <div class="entry-links">
+          <a href="data/Temporal_difference.pdf">Report</a>
+        </div>
+        <details>
+          <summary>Abstract</summary>
+          <p>Prediction applies to nearly every domain and helps determine the future behavior of an unknown system given the present state. While orthodox methods solve prediction problems by minimizing an error term between predicted and observed outcomes, temporal-difference (TD) methods minimize error between successive predictions. Prior to Sutton’s 1988 paper on TD learning, the performance and statistical properties of TD methods remained unexplored [1]. Still, the technique showed promise; with impressive implementations in Samuel’s checker player and Holland’s Bucket Brigade a formal investigation into the new learning technique was certainly warranted. With empirical and theoretic evidence, Sutton proves not only the convergence of TD strategies, but also their optimality as compared to traditional supervised learning methods; they converge quicker, produce more accurate predictions and require less computational power. In this paper, we attempt to replicate Sutton’s experiments and comment on the empirical accuracy and computational advantages of TD methods.</p>
+        </details>
+      </div>
+    </div>
 
-          <tr onmouseout="alignerf_stop()" onmouseover="alignerf_start()">
-            <td style="padding:16px;width:30%;vertical-align:middle">
-              <div class="one">
-                <div class="two" id='alignerf_image'>
-                  <img src='images/Skill-Acquisition.png' width="200" height="200"></div>
-                <img src='images/Skill-Acquisition.png' width="200" height="200">
-              </div>
-              <script type="text/javascript">
-                function alignerf_start() {
-                  document.getElementById('SkillAcc').style.opacity = "1";
-                }
+    <div class="entry">
+      <div class="thumb"><a href="data/CorrelatedQLearning.pdf"><img src="images/CorrelatedQLearning.png" alt="" loading="lazy"></a></div>
+      <div>
+        <a class="title" href="data/CorrelatedQLearning.pdf">Correlated Q-Learning</a>
+        <div class="authors"><strong>Scott Merrill</strong></div>
+        <div class="entry-links">
+          <a href="data/CorrelatedQLearning.pdf">Report</a>
+        </div>
+        <details>
+          <summary>Abstract</summary>
+          <p>Reinforcement Learning (RL) is commonly formulated as a Markov Decision Process (MDP), enabling a single agent to learn a sequence of actions that maximizes cumulative reward. However, this framework fails to account for environments in which multiple agents interact, each influencing the environment through cooperative or competitive behavior. Such multiagent settings are more accurately modeled as Markov Games and require solution concepts beyond single-agent optimality. Existing approaches for multiagent RL exhibit notable limitations: Littman’s Friend-or-Foe-Q (FF-Q) is restricted to two-player zero-sum games, while Hu and Wellman’s Nash-Q applies to general-sum games but converges only under the assumption of a unique Nash equilibrium. To address these constraints, Greenwald and Hall proposed Correlated-Q (CE-Q), which generalizes both FF-Q and Nash-Q by converging to correlated equilibria and demonstrating empirical convergence across several Markov Games. In this paper, we replicate Greenwald’s Soccer Game experiment to evaluate the convergence behavior of CE-Q in zero-sum environments and assess its suitability for broader general-sum multiagent settings.</p>
+        </details>
+      </div>
+    </div>
 
-                function alignerf_stop() {
-                  document.getElementById('SkillAcc').style.opacity = "0";
-                }
-                alignerf_stop()
-              </script>
-            </td>
-            <td style="padding:8px;width:70%;vertical-align:middle">
-              <a href="data/NLP_Final_Project_Report.pdf">
-                <span class="papertitle">Skill-Acquisition in LLM Agents</span>
-              </a>
-              <br>
-              <strong>Scott Merrill</strong>,
-              Titus Spielvogel, 
-              Isai Garcia-Baza
-              <br>
-              <a href="data/NLP_Final_Project_Report.pdf">Report</a> /
-              <a href="data/llm_skill_slides.pdf">Slides</a>
-              <p></p>
-              <p>
-                We investigate how Large Language Model
-                Agents (LLM Agents) can acquire new skills
-                from a set of primitive actions that help to solve
-                tasks in a specific environment. We present four
-                changes to LearnAct (Zhao et al., 2024). Our
-                changes mostly target the tool creation process.
-                We evaluate our modifications on the Gripper
-                environment and compare them to LearnAct.
-                To investigate the effect of each proposed mod-
-                ification we perform an ablation study.
-            </p>
-            </td>
-          </tr>
+    <div class="entry">
+      <div class="thumb"><a href="data/Supervised_learning.pdf"><img src="images/Supervised_learning.png" alt="" loading="lazy"></a></div>
+      <div>
+        <a class="title" href="data/Supervised_learning.pdf">Supervised Learning</a>
+        <div class="authors"><strong>Scott Merrill</strong></div>
+        <div class="entry-links">
+          <a href="data/Supervised_learning.pdf">Report</a>
+        </div>
+        <details>
+          <summary>Abstract</summary>
+          <p>The class of supervised machine learning algorithms attempt to approximate a function that maps inputs to labeled outputs. A wide range of supervised algorithms exist, each with unique characteristics. The appropriate algorithm for a given problem is thus dependent on the amount and type of input data as well as training and testing constraints. This project explores the properties of several supervised learning algorithms on two datasets to examine the types of problems certain algorithms may outperform. We specifically train Decision Tree, AdaBoost, Neural Network, Support Vector Machine and KNearest Neighbor models and explore the effects various hyperparameters have on the bias-variance tradeoff.</p>
+        </details>
+      </div>
+    </div>
 
+    <div class="entry">
+      <div class="thumb"><a href="data/RandomizedOptimization.pdf"><img src="images/RandomizedOptimization.png" alt="" loading="lazy"></a></div>
+      <div>
+        <a class="title" href="data/RandomizedOptimization.pdf">Randomized Optimization</a>
+        <div class="authors"><strong>Scott Merrill</strong></div>
+        <div class="entry-links">
+          <a href="data/RandomizedOptimization.pdf">Report</a>
+        </div>
+        <details>
+          <summary>Abstract</summary>
+          <p>Optimization algorithms seek to find a set of inputs that maximize or minimize the value of a given objective function. These techniques are particularly useful when objective functions are complex, multidimensional, or lack a closed form solution. Randomized optimization methods make repeated random steps to incrementally improve a solution. Unlike gradient-based optimization methods, randomized optimization techniques can be applied to discontinuous, non-differentiable objective functions and thus are applicable to many more domains. This paper explores several toy examples of discontinuous objective functions to compare the performance of popular randomized optimization algorithms. In particular, we look at Random Hill Climbing (RHC), Simulated Annealing (SA), Genetic Algorithms (GA) and Mutual-Information-Maximizing Input Clustering (MIMIC) to identify the types of problems in which each of these algorithms excel. Further, the hyperparameters of each algorithm will be altered to identify their effects on objective function optimization and run time. Finally, we will apply RHC, SA and GA to a continuous objective function—particularly the loss function of the Neural Network (NN) used in Assignment 1—and compare their performance to gradient descent. We will then comment on when randomized optimization algorithms may be preferred to gradientbased methods in continuous domains.</p>
+        </details>
+      </div>
+    </div>
 
-       <tr onmouseout="alignerf_stop()" onmouseover="alignerf_start()">
-            <td style="padding:16px;width:30%;vertical-align:middle">
-              <div class="one">
-                <div class="two" id='alignerf_image'>
-                  <img src='images/AI-Med.png' width="200" height="200"></div>
-                <img src='images/AI-Med.png' width="200" height="200">
-              </div>
-              <script type="text/javascript">
-                function alignerf_start() {
-                  document.getElementById('AI-Med').style.opacity = "1";
-                }
+    <div class="entry">
+      <div class="thumb"><a href="data/UnsupervisedLearning.pdf"><img src="images/UnsupervisedLearning.png" alt="" loading="lazy"></a></div>
+      <div>
+        <a class="title" href="data/UnsupervisedLearning.pdf">Unsupervised Learning and Dimensionality Reduction</a>
+        <div class="authors"><strong>Scott Merrill</strong></div>
+        <div class="entry-links">
+          <a href="data/UnsupervisedLearning.pdf">Report</a>
+        </div>
+        <details>
+          <summary>Abstract</summary>
+          <p>This paper investigates unsupervised learning through the tasks of clustering and dimensionality reduction, where models operate solely on input features without labeled data. We evaluate k-means (KM) and Gaussian Mixture Models (GMM), representing hard and soft clustering approaches, respectively, across two datasets differing in size, dimensionality, multicollinearity, and outliers, and assess their effectiveness as feature engineering methods by using cluster outputs to train a neural network (NN). Additionally, we apply principal component analysis (PCA), independent component analysis (ICA), random projections (RP), and recursive feature elimination (RFE) to reduce dimensionality, rerun clustering on the transformed data, and train NNs on each reduced representation. Performance comparisons are used to analyze the suitability of each clustering and dimensionality reduction technique and to identify conditions under which specific methods are preferred.</p>
+        </details>
+      </div>
+    </div>
+  </section>
 
-                function alignerf_stop() {
-                  document.getElementById('AI-Med').style.opacity = "0";
-                }
-                alignerf_stop()
-              </script>
-            </td>
-            <td style="padding:8px;width:70%;vertical-align:middle">
-              <a href="data/COMP_790_Medical_Diagnostics.pdf">
-                <span class="papertitle">Securing AI-Driven Medical Diagnostics: Detecting Adversarial Examples in Healthcare Imaging</span>
-              </a>
-              <br>
-              Saurav Raj Pandey,
-              <strong>Scott Merrill</strong>,
-              <br>
-              <a href="data/COMP_790_Medical_Diagnostics.pdf">Report</a>
-              <p></p>
-              <p>
-              Machine Learning (ML) models have revolutionized health-
-              care diagnostics but are vulnerable to adversarial attacks,
-              where subtle input modifications can lead to inaccurate diag-
-              nosis. In this work, we evaluate the vulnerability of AI-driven
-              medical diagnostics to gradient-based attacks – Universal Ad-
-              versarial Perturbation (UAP) and Projected Gradient Descent
-              (PGD). We find a roughly 36% and 60% drops in accuracy
-              in popular deep learning models like VGG16 and Efficient-
-              NetB0 respectively due to the adversarial perturbations. To
-              mitigate these threats, we build a simple yet accurate detection
-              framework that is 95% accurate for identifying UAP pertur-
-              bations and 72% for PGD perturbations. Our findings support
-              the urgent need for robust defenses to secure AI systems in
-              high-stakes areas such as healthcare.
-            </p>
-            </td>
-          </tr>
+  <section id="teaching">
+    <h2>Teaching</h2>
+    <ul class="plain">
+      <li><span class="when">Spring 2026</span><span>Graduate Student Instructor, DATA 140 &mdash; <a href="teaching.html#slides">Slides</a> &middot; <a href="teaching.html#exams">Exams</a></span></li>
+      <li><span class="when">Fall 2025</span><span>Graduate Teaching Assistant, DATA 140</span></li>
+      <li><span class="when">Fall 2024</span><span>Graduate Teaching Assistant, DATA 140</span></li>
+      <li><span class="when">Spring 2024</span><span>Graduate Teaching Assistant, DATA 140</span></li>
+    </ul>
+  </section>
 
-      <tr onmouseout="alignerf_stop()" onmouseover="alignerf_start()">
-            <td style="padding:16px;width:30%;vertical-align:middle">
-              <div class="one">
-                <div class="two" id='alignerf_image'>
-                  <img src='images/OOD_EVO.png' width="200" height="200"></div>
-                <img src='images/OOD_EVO.png' width="200" height="200">
-              </div>
-              <script type="text/javascript">
-                function alignerf_start() {
-                  document.getElementById('OOD_EVO').style.opacity = "1";
-                }
+  <section id="certifications">
+    <h2>Certifications &amp; Licenses</h2>
+    <ul class="plain">
+      <li><span class="when"><a href="https://www.cfainstitute.org/programs/cfa-program">CFA</a></span><span>Chartered Financial Analyst &mdash; passed all levels on the first attempt, scoring above the 90th percentile on each.</span></li>
+      <li><span class="when"><a href="https://www.garp.org/frm">FRM</a></span><span>Financial Risk Manager &mdash; passed all parts on the first attempt, scoring in the top quartile on each.</span></li>
+      <li><span class="when"><a href="https://www.finra.org/registration-exams-ce/qualification-exams/series7">Series 7</a></span><span>General Securities Representative (expired).</span></li>
+      <li><span class="when"><a href="https://www.finra.org/registration-exams-ce/qualification-exams/securities-industry-essentials-exam">SIE</a></span><span>Securities Industry Essentials (expired).</span></li>
+    </ul>
+  </section>
 
-                function alignerf_stop() {
-                  document.getElementById('OOD_EVO').style.opacity = "0";
-                }
-                alignerf_stop()
-              </script>
-            </td>
-            <td style="padding:8px;width:70%;vertical-align:middle">
-              <a href="data/Evolution_Project.pdf">
-                <span class="papertitle">Evolutionary Approaches for OOD Ensembles</span>
-              </a>
-              <br>
-              <strong>Scott Merrill</strong>,
-              <br>
-              <a href="data/Evolution_Project.pdf">Report</a>
-              <p></p>
-              <p>
-              Traditional Machine Learning (ML) models are trained under the assumption that the training data
-              and testing data follow the same distribution. However, such assumption might not hold in practice.
-              The Out-of-Distribution (OOD) generalization task aims to train trustworthy worthy models under
-              any hypothetical distribution shift. One approach to this problem may be to ensemble a diverse
-              collection of models. Given each individual model is reasonably accurate and produces independent
-              errors with respect to the other models, mistakes may cancel out leading to an ensemble with
-              good generalization ability Johansson et al. [2007]. This paper explores several approaches based
-              on Evolutionary Algorithms (EA) to construct ensembles for OOD generalization. In total, four
-              algorithms are considered which can be broadly categorized based on the evolutionary fitness function
-              they are optimizing. Two algorithms attempt to optimize for Quality Diversity (QD) Pugh et al.
-              [2016]; that is, models that are both accurate and novel. The second class of algorithms attempts to
-              optimize a fitness function to approximate the true OOD accuracy. We compare the two approaches
-              and comment on the appropriateness of each objective for OOD generalization.
-            </p>
-            </td>
-          </tr>
+</main>
 
-          <tr onmouseout="alignerf_stop()" onmouseover="alignerf_start()">
-            <td style="padding:16px;width:30%;vertical-align:middle">
-              <div class="one">
-                <div class="two" id='alignerf_image'>
-                  <img src='images/COMP_755.png' width="200" height="200"></div>
-                <img src='images/COMP_755.png' width="200" height="200">
-              </div>
-              <script type="text/javascript">
-                function alignerf_start() {
-                  document.getElementById('COMP_755').style.opacity = "1";
-                }
+<footer>
+  <div class="container">&copy; 2026 Scott Merrill</div>
+</footer>
 
-                function alignerf_stop() {
-                  document.getElementById('COMP_755').style.opacity = "0";
-                }
-                alignerf_stop()
-              </script>
-            </td>
-            <td style="padding:8px;width:70%;vertical-align:middle">
-              <a href="data/COMP_755.pdf">
-                <span class="papertitle">Deep Learning for Point Cloud Classification</span>
-              </a>
-              <br>
-              Anirudh Patil, 
-              Johnathan Leung, 
-              <strong>Scott Merrill</strong>, 
-              Luke Duan
-              <br>
-              <a href="data/COMP_755.pdf">Report</a>
-              <p></p>
-              <p>
-              Recent advancements in remote sensing technologies have led to the growing popularity of three-dimensional (3D) representations of objects and scenes across industries, including autonomous driving, robotics, and medical imaging. Point clouds, a common format for storing 3D data from sensors, present unique challenges for applying deep learning techniques, which have demonstrated groundbreaking results in 2D image segmentation and classification. A key challenge in working with point clouds lies in their lack of a prescribed point order, requiring models to enforce permutation invariance—ensuring predictions remain consistent regardless of point arrangement. Additionally, constructing local features in point clouds is complicated by factors such as variable point densities and the need for efficient aggregation of neighborhood information.
-              This report explores state-of-the-art methods for addressing these challenges, with a particular focus on Transformer-based architectures. Initially developed for natural language processing, the Transformer model has been successfully applied to point clouds to model local contexts and point relationships. Despite its promising results, there remain areas for improvement, such as enhancing local feature aggregation, optimizing embedding modules, and increasing the efficiency of the attention layer. We investigate these challenges and propose potential improvements in the Point Cloud Transformer model to enhance 3D point cloud classification accuracy while maintaining computational efficiency.
-            </p>
-            </td>
-          </tr>
-
-       <tr onmouseout="alignerf_stop()" onmouseover="alignerf_start()">
-                <td style="padding:16px;width:30%;vertical-align:middle">
-                  <div class="one">
-                    <div class="two" id='alignerf_image'>
-                      <img src='images/OOD_Ensemble.png' width="200" height="200"></div>
-                    <img src='images/OOD_Ensemble.png' width="200" height="200">
-                  </div>
-                  <script type="text/javascript">
-                    function alignerf_start() {
-                      document.getElementById('OOD_Ensemble').style.opacity = "1";
-                    }
-
-                    function alignerf_stop() {
-                      document.getElementById('OOD_Ensemble').style.opacity = "0";
-                    }
-                    alignerf_stop()
-                  </script>
-                </td>
-                <td style="padding:8px;width:70%;vertical-align:middle">
-                  <a href="data/OOD_Ensembles_Final.pdf">
-                    <span class="papertitle">Ensemble Pruning for OOD Generalization</span>
-                  </a>
-                  <br>
-                  <strong>Scott Merrill</strong>
-                  <br>
-                  <a href="data/OOD_Ensembles_Final.pdf">Report</a>
-                  <p></p>
-                  <p>
-                  Out-of-distribution (OOD) generalization presents a significant challenge in ma-
-                  chine learning, especially for tabular data, which is prevalent in critical domains
-                  like healthcare and finance. A key obstacle in improving OOD performance is
-                  the lack of reliable proxy measures for OOD behavior. While in-distribution (ID)
-                  metrics, such as accuracy, are commonly used for model selection, they often fail
-                  to correlate well with OOD performance. In this work, we introduce a systematic
-                  framework for identifying OOD proxy metrics that can be utilized for both model
-                  calibration and selection across a wide range of downstream tasks. We demonstrate
-                  how these OOD proxies can be integrated into an evolutionary ensemble pruning
-                  algorithm. Our experiments show that optimizing for validation AUC leads to
-                  overfitting to ID data, resulting in suboptimal performance in real-world settings.
-                  In contrast, optimizing for our proposed OOD metrics results in ensemble models
-                  that are more robust to distribution shifts. These findings highlight the need for
-                  OOD-aware model selection strategies and provide practical insights for building
-                  models that perform well across environments.
-                </p>
-                </td>
-              </tr>
-
-            <tr onmouseout="alignerf_stop()" onmouseover="alignerf_start()">
-            <td style="padding:16px;width:30%;vertical-align:middle">
-              <div class="one">
-                <div class="two" id='alignerf_image'>
-                  <img src='images/DeepQLearning.png' width="200" height="200"></div>
-                <img src='images/DeepQLearning.png' width="200" height="200">
-              </div>
-              <script type="text/javascript">
-                function alignerf_start() {
-                  document.getElementById('DeepQLearning').style.opacity = "1";
-                }
-
-                function alignerf_stop() {
-                  document.getElementById('DeepQLearning').style.opacity = "0";
-                }
-                alignerf_stop()
-              </script>
-            </td>
-            <td style="padding:8px;width:70%;vertical-align:middle">
-              <a href="data/DeepQLearning.pdf">
-                <span class="papertitle">Deep Q-Learning</span>
-              </a>
-              <br>
-              <strong>Scott Merrill</strong>
-              <br>
-              <a href="data/DeepQLearning.pdf">Report</a>
-              <p></p>
-              <p>
-              By rewarding desired behaviors and penalizing unwanted
-              actions, Reinforcement Learning applies concepts from
-              classical conditioning to train agents to optimally navigate an
-              environment. In 1992, Chris Watkins presented the proof of
-              convergence of a technique known as Q-Learning whereby
-              agents can be conditioned to identify and exploit the series of
-              actions that maximizes their cumulative reward [2]. Such
-              techniques, however, require finite state spaces and thus are
-              applicable only to select domains. Deep Q-Learning is an
-              extension of the original Q-Learning algorithm that is scalable
-              to infinite state-space environments. While Deep-Q Learning
-              algihm ae gaaeed to converge, several strategies can
-              be implemented to make convergence more likely [1].
-              In this paper we demonstrate the training of a Deep Q-
-              Network to teach a virtual agent to le OeAI Gm
-              LunarLander-v2 environment. We demonstrate the use of
-              experience replay, fixed Q-Targets and 𝜖 −greedy exploration
-              which help support convergence and additionally explore how
-              hyperparameters can be tuned to enable efficient learning. This
-              work serves to demonstrate the efficiency of properly
-              parameterized Deep Q-Networks and highlight the broadened
-              class of infinite state space problems they can solve.
-              </p>
-            </td>
-          </tr>
-
-
-      <tr onmouseout="alignerf_stop()" onmouseover="alignerf_start()">
-            <td style="padding:16px;width:20%;vertical-align:middle">
-              <div class="one">
-                <div class="two" id='alignerf_image'>
-                  <img src='images/MDPs.png' width="200" height="200"></div>
-                <img src='images/MDPs.png' width="200" height="200">
-              </div>
-              <script type="text/javascript">
-                function alignerf_start() {
-                  document.getElementById('MDPs').style.opacity = "1";
-                }
-
-                function alignerf_stop() {
-                  document.getElementById('MDPs').style.opacity = "0";
-                }
-                alignerf_stop()
-              </script>
-            </td>
-            <td style="padding:8px;width:80%;vertical-align:middle">
-              <a href="data/MDPs.pdf">
-                <span class="papertitle">Markov Decision Processes</span>
-              </a>
-              <br>
-              <strong>Scott Merrill</strong>
-              <br>
-              <a href="data/MDPs.pdf">Report</a>
-              <p></p>
-              <p>
-              Unlike other Machine Learning paradigms concerned with prediction or
-              classification, Reinforcement Learning (RL) problems seek to train agents to act
-              optimally by rewarding desired behaviors and punishing unwanted actions. RL
-              typically requires casting the problem into a Markov Decision Process (MDP), which
-              may not be intuitive or well-suited for all problems. However, properly framing a
-              task as a RL problem often enables for efficient solutions. As such, RL techniques
-              are used widely in domains ranging from supply chain management to robotic
-              motion. This paper seeks to frame two complex problems as MDPs such that they
-              can be solved efficiently in the RL framework.
-              Three RL algorithms derived from Richard Bellman’s dynamic programming
-              equations will be used to solve two MDPs with very different properties. In
-              particular, policy iteration (PI), value iteration (VI) and Q-Learning (QL) will each
-              be considered; the performance of each of these algorithms will be analyzed as to
-              determine their properties and the types of problems in which each algorithm may
-              be preferred.
-              </p>
-            </td>
-          </tr>
-
-
-        <tr onmouseout="alignerf_stop()" onmouseover="alignerf_start()">
-            <td style="padding:16px;width:30%;vertical-align:middle">
-              <div class="one">
-                <div class="two" id='alignerf_image'>
-                  <img src='images/NBA_Predictions.png' width="200" height="200"></div>
-                <img src='images/NBA_Predictions.png' width="200" height="200">
-              </div>
-              <script type="text/javascript">
-                function alignerf_start() {
-                  document.getElementById('NBA_Predictions').style.opacity = "1";
-                }
-
-                function alignerf_stop() {
-                  document.getElementById('NBA_Predictions').style.opacity = "0";
-                }
-                alignerf_stop()
-              </script>
-            </td>
-            <td style="padding:8px;width:70%;vertical-align:middle">
-              <a href="data/NBA_Predictions.pdf">
-                <span class="papertitle">Predicting Win Probability for NBA Games</span>
-              </a>
-              <br>
-              <strong>Scott Merrill</strong>, 
-              Jiajie Chen, 
-              Mohammad Suffian Hamzah, 
-              Daniel Allen Lepkofker
-              <br>
-              <a href="data/NBA_Predictions.pdf">Report</a>
-              <p></p>
-              <p>
-              With recent legislation allowing sports gambling in some
-              US states, there is ample opportunity to bet and make money
-              on sportsbooks’ quoted odds and inefficiencies in their cal-
-              culations. In this paper, we explore different time-dependent
-              machine learning models and conduct experiments to deter-
-              mine their efficacy in predicting the outcome of NBA games.
-              We trained models to evaluate the outcome of each game by
-              examining the participating teams’ previous 10 games. We
-              further tune the hyper-parameters of these models, apply
-              regularization to prevent overfitting, experiment with vari-
-              ous loss functions and devise self-supervision tasks to aug-
-              ment their training. We finally show how our models can be
-              ensembled to further improve performance and outperform
-              popular modeling methods applied in the sports betting do-
-              main.
-              </p>
-            </td>
-          </tr>
-
-
-       <tr onmouseout="alignerf_stop()" onmouseover="alignerf_start()">
-            <td style="padding:16px;width:20%;vertical-align:middle">
-              <div class="one">
-                <div class="two" id='alignerf_image'>
-                  <img src='images/Temporal_difference.png' width="200" height="200"></div>
-                <img src='images/Temporal_difference.png' width="200" height="200">
-              </div>
-              <script type="text/javascript">
-                function alignerf_start() {
-                  document.getElementById('Temporal_difference').style.opacity = "1";
-                }
-
-                function alignerf_stop() {
-                  document.getElementById('Temporal_difference').style.opacity = "0";
-                }
-                alignerf_stop()
-              </script>
-            </td>
-            <td style="padding:8px;width:80%;vertical-align:middle">
-              <a href="data/Temporal_difference.pdf">
-                <span class="papertitle">Temporal Difference Prediction</span>
-              </a>
-              <br>
-              <strong>Scott Merrill</strong>
-              <br>
-              <a href="data/Temporal_difference.pdf">Report</a>
-              <p></p>
-              <p>
-              Prediction applies to nearly every domain and helps
-              determine the future behavior of an unknown system given
-              the present state. While orthodox methods solve
-              prediction problems by minimizing an error term between
-              predicted and observed outcomes, temporal-difference
-              (TD) methods minimize error between successive
-              predictions. Prior to Sutton’s 1988 paper on TD learning,
-              the performance and statistical properties of TD methods
-              remained unexplored [1]. Still, the technique showed
-              promise; with impressive implementations in Samuel’s
-              checker player and Holland’s Bucket Brigade a formal
-              investigation into the new learning technique was
-              certainly warranted. With empirical and theoretic
-              evidence, Sutton proves not only the convergence of TD
-              strategies, but also their optimality as compared to
-              traditional supervised learning methods; they converge
-              quicker, produce more accurate predictions and require
-              less computational power. In this paper, we attempt to
-              replicate Sutton’s experiments and comment on the
-              empirical accuracy and computational advantages of TD
-              methods.
-              </p>
-            </td>
-          </tr>
-
-
-        <tr onmouseout="alignerf_stop()" onmouseover="alignerf_start()">
-            <td style="padding:16px;width:30%;vertical-align:middle">
-              <div class="one">
-                <div class="two" id='alignerf_image'>
-                  <img src='images/CorrelatedQLearning.png' width="200" height="200"></div>
-                <img src='images/CorrelatedQLearning.png' width="200" height="200">
-              </div>
-              <script type="text/javascript">
-                function alignerf_start() {
-                  document.getElementById('CorrelatedQLearning').style.opacity = "1";
-                }
-
-                function alignerf_stop() {
-                  document.getElementById('CorrelatedQLearning').style.opacity = "0";
-                }
-                alignerf_stop()
-              </script>
-            </td>
-            <td style="padding:8px;width:80%;vertical-align:middle">
-              <a href="data/CorrelatedQLearning.pdf">
-                <span class="papertitle">Correlated Q-Learning</span>
-              </a>
-              <br>
-              <strong>Scott Merrill</strong>
-              <br>
-              <a href="data/CorrelatedQLearning.pdf">Report</a>
-              <p></p>
-              <p>
-              Reinforcement Learning (RL) is commonly formulated as a Markov Decision Process (MDP), enabling a single agent to learn a sequence of actions that maximizes cumulative reward. However, this framework fails to account for environments in which multiple agents interact, each influencing the environment through cooperative or competitive behavior. Such multiagent settings are more accurately modeled as Markov Games and require solution concepts beyond single-agent optimality. Existing approaches for multiagent RL exhibit notable limitations: Littman’s Friend-or-Foe-Q (FF-Q) is restricted to two-player zero-sum games, while Hu and Wellman’s Nash-Q applies to general-sum games but converges only under the assumption of a unique Nash equilibrium. To address these constraints, Greenwald and Hall proposed Correlated-Q (CE-Q), which generalizes both FF-Q and Nash-Q by converging to correlated equilibria and demonstrating empirical convergence across several Markov Games. In this paper, we replicate Greenwald’s Soccer Game experiment to evaluate the convergence behavior of CE-Q in zero-sum environments and assess its suitability for broader general-sum multiagent settings.
-              </p>
-            </td>
-          </tr>
-
-
-        <tr onmouseout="alignerf_stop()" onmouseover="alignerf_start()">
-            <td style="padding:16px;width:20%;vertical-align:middle">
-              <div class="one">
-                <div class="two" id='alignerf_image'>
-                  <img src='images/Supervised_learning.png' width="200" height="200"></div>
-                <img src='images/Supervised_learning.png' width="200" height="200">
-              </div>
-              <script type="text/javascript">
-                function alignerf_start() {
-                  document.getElementById('Supervised_learning').style.opacity = "1";
-                }
-
-                function alignerf_stop() {
-                  document.getElementById('Supervised_learning').style.opacity = "0";
-                }
-                alignerf_stop()
-              </script>
-            </td>
-            <td style="padding:8px;width:80%;vertical-align:middle">
-              <a href="data/Supervised_learning.pdf">
-                <span class="papertitle">Supervised Learning</span>
-              </a>
-              <br>
-              <strong>Scott Merrill</strong>
-              <br>
-              <a href="data/Supervised_learning.pdf">Report</a>
-              <p></p>
-              <p>
-              The class of supervised machine learning algorithms attempt to
-              approximate a function that maps inputs to labeled outputs. A wide range of
-              supervised algorithms exist, each with unique characteristics. The appropriate
-              algorithm for a given problem is thus dependent on the amount and type of input
-              data as well as training and testing constraints. This project explores the
-              properties of several supervised learning algorithms on two datasets to examine
-              the types of problems certain algorithms may outperform. We specifically train
-              Decision Tree, AdaBoost, Neural Network, Support Vector Machine and K-
-              Nearest Neighbor models and explore the effects various hyperparameters have
-              on the bias-variance tradeoff.
-              </p>
-            </td>
-          </tr>
-
-        <tr onmouseout="alignerf_stop()" onmouseover="alignerf_start()">
-            <td style="padding:16px;width:30%;vertical-align:middle">
-              <div class="one">
-                <div class="two" id='alignerf_image'>
-                  <img src='images/RandomizedOptimization.png' width="200" height="200"></div>
-                <img src='images/RandomizedOptimization.png' width="200" height="200">
-              </div>
-              <script type="text/javascript">
-                function alignerf_start() {
-                  document.getElementById('RandomizedOptimization').style.opacity = "1";
-                }
-
-                function alignerf_stop() {
-                  document.getElementById('RandomizedOptimization').style.opacity = "0";
-                }
-                alignerf_stop()
-              </script>
-            </td>
-            <td style="padding:8px;width:70%;vertical-align:middle">
-              <a href="data/RandomizedOptimization.pdf">
-                <span class="papertitle">Randomized Optimization</span>
-              </a>
-              <br>
-              <strong>Scott Merrill</strong>
-              <br>
-              <a href="data/RandomizedOptimization.pdf">Report</a>
-              <p></p>
-              <p>
-              Optimization algorithms seek to find a set of inputs that maximize
-              or minimize the value of a given objective function. These techniques
-              are particularly useful when objective functions are complex,
-              multidimension, or lack a closed form solution. Randomized
-              optimization methods make repeated random steps to incrementally
-              improve a solution. Unlike gradient-based optimization methods,
-              randomized optimization techniques can be applied to discontinuous,
-              non-differentiable objective functions and thus are applicable to many
-              more domains. This paper explores several toy examples of
-              discontinuous objective functions to compare the performance of
-              popular randomized optimization algorithms. In particular, we look at
-              Random Hill Climbing (RHC), Simulated Annealing (SA), Genetic
-              Algorithms (GA) and Mutual-Information-Maximizing Input
-              Clustering (MIMIC) to identify the types of problems in which each of
-              these algorithms excel. Further, the hyperparameters of each algorithm
-              will be altered to identify their effects on objective function
-              optimization and run time. Finally, we will apply RHC, SA and GA to
-              a continuous objective function—particularly the loss function of the
-              Neural Network (NN) used in Assignment 1—and compare their
-              performance to gradient decent. We will then comment on when
-              randomized optimization algorithms may be preferred to gradient-
-              based methods in continuous domains.
-              </p>
-            </td>
-          </tr>
-
-
-       <tr onmouseout="alignerf_stop()" onmouseover="alignerf_start()">
-            <td style="padding:16px;width:30%;vertical-align:middle">
-              <div class="one">
-                <div class="two" id='alignerf_image'>
-                  <img src='images/UnsupervisedLearning.png' width="200" height="200"></div>
-                <img src='images/UnsupervisedLearning.png' width="200" height="200">
-              </div>
-              <script type="text/javascript">
-                function alignerf_start() {
-                  document.getElementById('UnsupervisedLearning').style.opacity = "1";
-                }
-
-                function alignerf_stop() {
-                  document.getElementById('UnsupervisedLearning').style.opacity = "0";
-                }
-                alignerf_stop()
-              </script>
-            </td>
-            <td style="padding:8px;width:70%;vertical-align:middle">
-              <a href="data/UnsupervisedLearning.pdf">
-                <span class="papertitle">Unsupervised Learning and Dimensionality Reduction</span>
-              </a>
-              <br>
-              <strong>Scott Merrill</strong>
-              <br>
-              <a href="data/UnsupervisedLearning.pdf">Report</a>
-              <p></p>
-              <p>
-                This paper investigates unsupervised learning through the tasks of clustering and dimensionality reduction, where models operate solely on input features without labeled data. We evaluate k-means (KM) and Gaussian Mixture Models (GMM), representing hard and soft clustering approaches, respectively, across two datasets differing in size, dimensionality, multicollinearity, and outliers, and assess their effectiveness as feature engineering methods by using cluster outputs to train a neural network (NN). Additionally, we apply principal component analysis (PCA), independent component analysis (ICA), random projections (RP), and recursive feature elimination (RFE) to reduce dimensionality, rerun clustering on the transformed data, and train NNs on each reduced representation. Performance comparisons are used to analyze the suitability of each clustering and dimensionality reduction technique and to identify conditions under which specific methods are preferred.
-              </p>
-            </td>
-          </tr>
-          </tbody></table>
-
-
-
-          
-					<table style="width:100%; margin:0 auto; border:0; border-spacing:0; padding:16px;"><tbody>
-            <tr>
-              <td>
-                <h2>Miscellanea</h2>
-              </td>
-            </tr>
-          </tbody></table>
-          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-            						
-           
-            <tr>
-              <td align="center" style="padding:16px;width:20%;vertical-align:middle">
-						     <div class="colored-box" style="background-color: #edd892;">
-								 <h2>Teaching</h2>
-								 </div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:center">
-                Graduate Student Instructor, DATA 140 Spring 2026 (<a href="slides/data140/sp26/">Slides</a> <a href="exams/">Exams</a>)
-                <br>
-                Graduate Student Teaching Assistant, DATA 140 Fall 2025
-                <br>
-                Graduate Student Teaching Assistant, DATA 140 Spring 2024
-                <br>
-                Graduate Student Teaching Assistant, DATA 140 Fall 2024
-
-              </td>
-            </tr>
-            
-
-            <tr>
-              <td align="center" style="padding:16px;width:20%;vertical-align:middle">
-                 <div class="colored-box" style="background-color: #edd892;">
-                 <h2>Certifications and Liscenses</h2>
-                 </div>
-              </td>
-              <td style="padding:8px;width:80%;vertical-align:center">
-                <a href="https://www.cfainstitute.org/programs/cfa-program?s_cid=cpc-nl1_msq-amer-usca-fy26-brand-retargeting-b2c-SFDCDirect701KZ0000002kN9YAI-googleads-conversion-all-x-cfa-exstudtim-lf&gclsrc=aw.ds&gad_source=1&gad_campaignid=16807751704&gbraid=0AAAAAocOZ1lqYuGDlkAjxvV6EBtf5p4cs&gclid=CjwKCAiAjc7KBhBvEiwAE2BDOYr75hgaVa7aaD1NrkqRcdy62-T86yTPPYr1N6Hd4W1xQiLgVqZ1FxoC9SAQAvD_BwE">CFA</a>: Passed All exams on the first try scoring above the 90th percentile on each. 
-                <br>
-                <a href="https://www.garp.org/frm?utm_term=frm&utm_campaign=FRM+-+Search+-+Brand+-+FRM&utm_source=adwords&utm_medium=ppc&hsa_acc=5835942607&hsa_cam=20836947288&hsa_grp=156015802306&hsa_ad=786375877126&hsa_src=g&hsa_tgt=kwd-30992443&hsa_kw=frm&hsa_mt=b&hsa_net=adwords&hsa_ver=3&gad_source=1&gad_campaignid=20836947288&gbraid=0AAAAADmFcQ8pthLuM8e6YL0UDhUQ0vdMe&gclid=CjwKCAiAjc7KBhBvEiwAE2BDOdtBKcyOEvQYJO94QcCMYGVq7HTNLB-Go0xyXd1siwONETPSE8QCdBoCJ_wQAvD_BwE">FRM</a>: Passed all exams on the first try scoring in the top quartile on each exam.
-                <br>
-                <a href="https://corporatefinanceinstitute.com/resources/career/sie-exam/?utm_source=google&utm_medium=cpc&utm_campaign=Search_IntentFocus_US+CA+UK+SA&utm_term=&utm_content=167533161568&utm_matchtype=b&utm_device=c&utm_ad=706962514066&cfi_gad_clid=CjwKCAiAjc7KBhBvEiwAE2BDOTnF1FD-vl8zgTRS6NoJn_vfzi_URuc5WingSent5xY_EbC0UkcRohoCNo8QAvD_BwE&campaign=Search_IntentFocus_US+CA+UK+SA&adgroupid=167533161568&keyword=&device=c&network=g&placement=&adposition=&loc_physical_ms=1021906&loc_interest_ms=&campaignid=21255265130&gad_source=1&gad_campaignid=21255265130&gbraid=0AAAAAoJkId6Zk2gbk55zGrREDgDxH0tsU&gclid=CjwKCAiAjc7KBhBvEiwAE2BDOTnF1FD-vl8zgTRS6NoJn_vfzi_URuc5WingSent5xY_EbC0UkcRohoCNo8QAvD_BwE">SIE</a>: (expired).
-                <br>
-                <a href="https://www.finra.org/registration-exams-ce/qualification-exams/series7">Series 7</a>: (expired).
-              </td>
-            </tr>
-
-
-
-          </tbody></table>
-
-        </td>
-      </tr>
-    </table>
-  </body>
+</body>
 </html>
