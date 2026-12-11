@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resume &middot; Scott Merrill</title>
+  <meta name="author" content="Scott Merrill">
+  <meta name="description" content="Resume of Scott Merrill, PhD candidate at UNC Chapel Hill researching LLM interpretability, alignment, and AI control.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stylesheet.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container">
+    <a class="nav-name" href="index.html">Scott Merrill</a>
+    <div class="nav-links">
+      <a href="index.html#publications">Publications</a>
+      <a href="index.html#projects">Projects</a>
+      <a href="index.html#teaching">Teaching</a>
+      <a href="resume.html" aria-current="page">Resume</a>
+    </div>
+  </div>
+</nav>
+
+<main class="container">
+
+  <header class="hero" style="grid-template-columns:1fr;padding-bottom:24px">
+    <div>
+      <h1>Scott T. Merrill <span class="credentials">CFA, FRM</span></h1>
+      <p class="role">Ph.D. Candidate, Computer Science &middot; University of North Carolina at Chapel Hill</p>
+      <div class="links">
+        <a href="data/resume.pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20h14v-2H5zm7-3 6-6-1.41-1.41L13 13.17V3h-2v10.17L7.41 9.59 6 11z"/></svg>Download PDF</a>
+        <a href="mailto:smerrill@unc.edu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4.24-8 5-8-5V6l8 5 8-5z"/></svg>Email</a>
+        <a href="https://scholar.google.com/citations?user=m7SY2_gAAAAJ&amp;hl=en"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9zM5 13.18v4L12 21l7-3.82v-4L12 17z"/></svg>Google Scholar</a>
+        <a href="https://github.com/smerrillunc/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>GitHub</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="interests">
+    <h2>Research Interests</h2>
+    <p class="cv-text">
+      My research focuses on LLM interpretability, alignment, and AI control. I study how strategic deception
+      emerges during reasoning and training, how to detect it before it becomes difficult to reverse, and how to
+      steer models toward honest behavior. My broader goal is to prevent catastrophic loss of control as AI
+      systems become more capable and autonomous.
+    </p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+
+    <div class="cv-item">
+      <div class="cv-head"><span class="title">University of North Carolina at Chapel Hill</span><span class="cv-when">Expected May 2028</span></div>
+      <div class="cv-sub">Ph.D. Candidate, Computer Science &middot; Advisor: <a href="https://www.ssriva.com/">Shashank Srivastava</a></div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-head"><span class="title">Georgia Institute of Technology</span><span class="cv-when">May 2021</span></div>
+      <div class="cv-sub">M.S., Computer Science (Machine Learning) &middot; GPA: 4.0</div>
+    </div>
+    <div class="cv-item">
+      <div class="cv-head"><span class="title">Wake Forest University</span><span class="cv-when">May 2018</span></div>
+      <div class="cv-sub">B.S., Finance; double major in Computer Science &middot; GPA: 3.6</div>
+    </div>
+  </section>
+
+  <section id="publications">
+    <h2>Selected Publications &amp; Research Manuscripts</h2>
+
+    <div class="cv-item">
+      <div class="title">Preventing Deception with Sparse and Training-Free Token Interventions</div>
+      <div class="authors"><strong>Scott Merrill</strong>, <a href="https://www.ssriva.com/">Shashank Srivastava</a></div>
+      <div class="venue"><span class="tag">In preparation</span>arXiv release expected Dec 2026</div>
+      <p class="cv-desc">Developed a training-free method for detecting and intervening on deceptive reasoning tokens. Replacing
+        just <strong>1% of reasoning tokens reduced deception by 23%</strong> while largely preserving general capabilities and
+        incurring minimal computational overhead.</p>
+    </div>
+
+    <div class="cv-item">
+      <div class="title">What do Reasoning Monitors Really Learn?</div>
+      <div class="authors">Yuvraj Jain, Rishabhdev Potti, Kerem Zaman, <strong>Scott Merrill</strong>, <a href="https://www.ssriva.com/">Shashank Srivastava</a></div>
+      <div class="venue"><span class="tag">In preparation</span>arXiv expected Dec 2026 &middot; Working title</div>
+      <p class="cv-desc">Compared <strong>black-box (chain-of-thought) and white-box (activation-based) monitors</strong> for predicting future
+        model behavior. Identified <strong>key confounding factors</strong> affecting monitoring performance and investigated when
+        access to internal model representations provides a meaningful advantage over verbalized reasoning.</p>
+    </div>
+
+    <div class="cv-item">
+      <div class="title">Counterfactual Localization Reveals Transferable Internal Signals of Deceptive Commitment in Language Models</div>
+      <div class="authors"><strong>Scott Merrill</strong>, <a href="https://www.ssriva.com/">Shashank Srivastava</a></div>
+      <div class="venue"><span class="tag">Preprint</span>May 2026 &middot; Revised manuscript (<a href="https://arxiv.org/abs/2605.17113">earlier version</a>)</div>
+      <p class="cv-desc">Developed a counterfactual framework for identifying when models become committed to deception,
+        generating <strong>91.5B tokens</strong> across four reasoning models and five strategic environments. Identified
+        transferable attention circuits whose targeted intervention <strong>reduced deception by 26%</strong> across held-out
+        environments for R1-Distill-Qwen-7B.</p>
+    </div>
+
+    <div class="cv-item">
+      <div class="title">Grounding Civic Deliberation Simulation in Longitudinal Public Meeting Data</div>
+      <div class="authors"><strong>Scott Merrill</strong>, <a href="https://www.ssriva.com/">Shashank Srivastava</a></div>
+      <div class="venue"><span class="tag">Preprint</span>Nov 2025 &middot; Revised manuscript (<a href="https://arxiv.org/abs/2511.17813">earlier version</a>)</div>
+      <p class="cv-desc">Developed a multimodal pipeline for constructing longitudinal, speaker-attributed datasets from public
+        recordings, yielding 24.2M words across 2,209 meetings. Trained persona-conditioned LLMs that roughly
+        doubled speaker fidelity relative to prompting baselines and generated dialogue that humans struggled to
+        distinguish from real deliberation.</p>
+    </div>
+
+    <div class="cv-item">
+      <div class="title">Population-Based Learning in Simple Stochastic Games</div>
+      <div class="authors"><strong>Scott Merrill</strong>, Alex McAvoy</div>
+      <div class="venue"><span class="tag">In preparation</span></div>
+      <p class="cv-desc">Investigated how population-level stochasticity affects cooperation among self-interested reinforcement
+        learning agents. Demonstrated that randomized interactions can <strong>reverse inefficient self-play outcomes
+        and elicit cooperative behavior</strong> across multiple social dilemmas.</p>
+    </div>
+  </section>
+
+  <section id="research">
+    <h2>Research Experience</h2>
+
+    <div class="cv-item">
+      <div class="cv-head"><span class="title">Advanced Micro Devices (AMD)</span><span class="cv-when">May 2026 &ndash; Present</span></div>
+      <div class="cv-sub">Research Intern &middot; San Jose, CA</div>
+      <ul class="cv-bullets">
+        <li>Achieved <strong>4&times; faster</strong> sparse autoencoder training and enabled <strong>4&times; larger</strong> feature dictionaries versus conventional baselines by developing optimized 4-bit training algorithms.</li>
+        <li>Learned sparse features capturing deceptive reasoning, strategic behavior, and misrepresentation with minimal reconstruction loss.</li>
+        <li>Earned the <strong>highest possible internship performance rating</strong>; research in preparation for submission to MLSys 2027.</li>
+      </ul>
+    </div>
+
+    <div class="cv-item">
+      <div class="cv-head"><span class="title">University of North Carolina at Chapel Hill</span><span class="cv-when">Aug 2023 &ndash; Present</span></div>
+      <div class="cv-sub">Graduate Research Assistant &middot; Chapel Hill, NC</div>
+      <ul class="cv-bullets">
+        <li>Conduct independent and collaborative research in <strong>AI safety, mechanistic interpretability, and alignment</strong> under Dr. Shashank Srivastava.</li>
+        <li>Design and execute large-scale experiments involving <strong>distributed GPU inference, causal interventions, activation-based probing, and model fine-tuning</strong>.</li>
+        <li>Collaborate with Dr. Alex McAvoy on <strong>multi-agent reinforcement learning and evolutionary game theory</strong>, studying strategic incentives and emergent behavior.</li>
+      </ul>
+    </div>
+
+    <div class="cv-item">
+      <div class="cv-head"><span class="title">Wake Forest University</span><span class="cv-when">Aug 2022 &ndash; Aug 2023</span></div>
+      <div class="cv-sub">Graduate Research Assistant &middot; Remote</div>
+      <ul class="cv-bullets">
+        <li>Conducted research under Dr. Grey Ballard on <strong>numerical optimization and tensor decomposition</strong>, implementing Newton&rsquo;s method in MATLAB and exploring extensions for faster matrix multiplication.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="industry">
+    <h2>Quantitative Research &amp; Industry Experience</h2>
+
+    <div class="cv-item">
+      <div class="cv-head"><span class="title">Citigroup</span><span class="cv-when">Jul 2021 &ndash; Aug 2023</span></div>
+      <div class="cv-sub">Quantitative Researcher, Equities &amp; Loans &middot; New York, NY</div>
+      <ul class="cv-bullets">
+        <li>Built high-frequency models forecasting equity price movements <strong>5&ndash;10 seconds</strong> ahead; evaluated signals for algorithmic execution and trading-cost reduction.</li>
+        <li>Reduced secondary-market loan execution-price prediction errors, added confidence estimates, and built ML recommendation models for syndicated loan trading.</li>
+        <li>Designed inventory- and risk-aware quote adjustments and enhanced constrained CLO portfolio optimization to prioritize desk trading objectives.</li>
+      </ul>
+    </div>
+
+    <div class="cv-item">
+      <div class="cv-head"><span class="title">Citigroup</span><span class="cv-when">Jul &ndash; Aug 2020</span></div>
+      <div class="cv-sub">Quantitative Research Summer Analyst</div>
+      <p class="cv-desc">Researched interest-rate forecasting and mortgage-prepayment models to evaluate cash flows, duration risk, and mortgage-backed securities valuation.</p>
+    </div>
+
+    <div class="cv-item">
+      <div class="cv-head"><span class="title">Weather Prophets</span><span class="cv-when">Aug &ndash; Dec 2019</span></div>
+      <div class="cv-sub">Quantitative Researcher</div>
+      <p class="cv-desc">Built and backtested commodity trading signals from proprietary weather forecasts and futures data; automated Bloomberg API&ndash;based monitors to identify trading opportunities.</p>
+    </div>
+
+    <div class="cv-item">
+      <div class="cv-head"><span class="title">Soci&eacute;t&eacute; G&eacute;n&eacute;rale</span><span class="cv-when">2016 &ndash; 2019</span></div>
+      <div class="cv-sub">Analyst / Summer Analyst (incl. internships)</div>
+      <p class="cv-desc">Built Python trading infrastructure and risk-monitoring dashboards; implemented pre-trade controls to enforce market-access and exchange-licensing restrictions.</p>
+    </div>
+  </section>
+
+  <section id="teaching">
+    <h2>Teaching Experience</h2>
+
+    <div class="cv-item">
+      <div class="cv-head"><span class="title">University of North Carolina at Chapel Hill</span><span class="cv-when">Jan &ndash; May 2026</span></div>
+      <div class="cv-sub">Instructor, DATA 140: Introduction to Data Structures and Management &middot; <a href="teaching.html">Course materials</a></div>
+      <p class="cv-desc">Designed and delivered a full undergraduate course for <strong>80+ students</strong>, covering algorithms, programming, and machine learning.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container"><a href="index.html">&larr; Back to home</a></div>
+</footer>
+
+</body>
+</html>
